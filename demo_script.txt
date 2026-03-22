@@ -1,0 +1,8 @@
+Most people have no idea how much invisible tracking happens every minute on their phones.
+Right now, apps on your device are silently pinging analytics and ad companies in the background.
+TrackStop exposes those trackers live and lets you block them instantly.
+It runs a private local VPN on your phone that inspects traffic metadata and filters known tracker domains before they leave the device.
+Watch what happens when I open Instagram.
+Now I’ll block ad and analytics trackers for this app and you’ll see the feed change in real time.
+TrackStop is fully open source, offline-first, and built so anyone can verify exactly what it does.
+If you care about digital privacy, install TrackStop and see the truth from your own phone.
